@@ -1,2 +1,1 @@
-# community-projects
-community-projects
+Community-built projects by CodeRavens members.
